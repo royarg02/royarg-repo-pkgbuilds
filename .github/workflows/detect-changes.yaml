@@ -33,5 +33,6 @@ jobs:
             slock-royarg-git: 'slock-royarg-git/**'
             st-royarg-git: 'st-royarg-git/**'
             twemoji-mozilla: 'twemoji-mozilla/**'
+            twemoji-librewolf: 'twemoji-librewolf/**'
             xivr: 'xivr/**'
 
