@@ -1,6 +1,6 @@
 pkgbase = dwm-royarg-git
 	pkgdesc = A modified version of the dynamic window manager for X.
-	pkgver = 6.8.r14.1563572
+	pkgver = 6.8.r15.d33357c
 	pkgrel = 1
 	url = https://dwm.suckless.org
 	arch = i686
