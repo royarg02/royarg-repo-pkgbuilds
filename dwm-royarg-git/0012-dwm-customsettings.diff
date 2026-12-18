@@ -8,7 +8,7 @@ index 995cde8..a29c21c 100644
  	 */
 -	/* class      instance    title       tags mask     isfloating   monitor */
 -	{ "Gimp",     NULL,       NULL,       0,            1,           -1 },
--	{ "Firefox",  NULL,       NULL,       1 << 8,       0,           -1 },
+-	{ "firefox",  NULL,       NULL,       1 << 8,       0,           -1 },
 +	/* class               instance  title                     tags mask  isfloating  monitor */
 +	{ "firefox",           NULL,     "About Mozilla Firefox",  0,         1,          -1 },
 +	{ "firefox",           NULL,     "Picture-in-Picture",    ~0,         1,          -1 },
